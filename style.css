@@ -20,9 +20,10 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center center;
   border-radius: 50%;
   display: block;
+  transform: scale(1.02); /* slight zoom to fill ring edge */
 }
 
 /* ── PROJECT CAROUSEL ── */
@@ -897,7 +898,7 @@ img, svg { display: block; max-width: 100%; }
   border-radius: 100px;
   font-family: var(--font-mono);
 }
-.project-links { display: flex; gap: 10px; }
+.project-links { display: flex; gap: 10px; flex-wrap: wrap; }
 .project-link {
   font-size: 0.82rem;
   font-weight: 600;
@@ -905,6 +906,13 @@ img, svg { display: block; max-width: 100%; }
   transition: color var(--transition);
 }
 .project-link:hover { color: var(--accent-2); }
+.project-link-ios {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-3);
+  transition: color var(--transition);
+}
+.project-link-ios:hover { color: #6ee7b7; }
 .project-link-disabled {
   font-size: 0.82rem;
   color: var(--text-muted);
