@@ -22,6 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initSkillBars();
   initActiveNav();
   initScrollIndicator();
+  initCarousels();
 });
 
 /* ══════════════════════════════════════
@@ -335,3 +336,60 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     }
   });
 });
+
+/* ══════════════════════════════════════
+   PROJECT IMAGE CAROUSELS
+   ══════════════════════════════════════ */
+function initCarousels() {
+  const carousels = [
+    { id: 'plantic-carousel',  dotsId: 'plantic-dots'  },
+    { id: 'v2rayv-carousel',   dotsId: 'v2rayv-dots'   },
+    { id: 'brookli-carousel',  dotsId: 'brookli-dots'  },
+  ];
+
+  carousels.forEach(({ id, dotsId }) => {
+    const carousel = document.getElementById(id);
+    const dotsContainer = document.getElementById(dotsId);
+    if (!carousel || !dotsContainer) return;
+
+    const slides = carousel.querySelectorAll('.proj-slide');
+    const dots   = dotsContainer.querySelectorAll('.cdot');
+    if (slides.length < 2) return;
+
+    let current   = 0;
+    let timer     = null;
+    const DELAY   = 3200;
+
+    function goTo(idx) {
+      slides[current].classList.remove('active');
+      dots[current].classList.remove('active');
+      current = (idx + slides.length) % slides.length;
+      slides[current].classList.add('active');
+      dots[current].classList.add('active');
+    }
+
+    function startAuto() {
+      timer = setInterval(() => goTo(current + 1), DELAY);
+    }
+
+    function stopAuto() {
+      clearInterval(timer);
+      timer = null;
+    }
+
+    // Dot click navigation
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        stopAuto();
+        goTo(i);
+        startAuto();
+      });
+    });
+
+    // Pause on hover
+    carousel.closest('.project-card')?.addEventListener('mouseenter', stopAuto);
+    carousel.closest('.project-card')?.addEventListener('mouseleave', startAuto);
+
+    startAuto();
+  });
+}

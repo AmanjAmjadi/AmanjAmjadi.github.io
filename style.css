@@ -2,6 +2,65 @@
    AMANJ AMJADI — PORTFOLIO STYLESHEET
    ════════════════════════════════════════ */
 
+/* ── REAL PROJECT IMAGES ── */
+.proj-single-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.4s var(--ease-out);
+}
+.project-card:hover .proj-single-img {
+  transform: scale(1.04);
+}
+
+/* ── PROJECT CAROUSEL ── */
+.project-image-carousel {
+  overflow: hidden;
+  position: relative;
+}
+.proj-carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.proj-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  display: block;
+}
+.proj-slide.active {
+  opacity: 1;
+  position: relative;
+}
+.carousel-dots {
+  position: absolute;
+  bottom: 44px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px;
+  z-index: 5;
+}
+.cdot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  cursor: pointer;
+  transition: background var(--transition), transform var(--transition);
+}
+.cdot.active {
+  background: white;
+  transform: scale(1.3);
+}
+
 /* ── DESIGN TOKENS ── */
 :root {
   --bg-base:        #080c14;
@@ -766,6 +825,11 @@ img, svg { display: block; max-width: 100%; }
 .pi-green  { background: linear-gradient(135deg, #0a2010, #0f3d20); color: #4ade80; }
 .pi-cyan   { background: linear-gradient(135deg, #0a2030, #0a3a4a); color: #22d3ee; }
 .pi-orange { background: linear-gradient(135deg, #1a0e00, #3d2200); color: #fb923c; }
+
+/* Carousel image taller height for real screenshots */
+.project-image-carousel {
+  height: 220px;
+}
 
 .project-overlay {
   position: absolute;
