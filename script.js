@@ -23,6 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initActiveNav();
   initScrollIndicator();
   initCarousels();
+  initLightbox();
 });
 
 /* ══════════════════════════════════════
@@ -394,3 +395,103 @@ function initCarousels() {
     startAuto();
   });
 }
+
+/* ══════════════════════════════════════
+   LIGHTBOX — click image to view fullscreen
+   ══════════════════════════════════════ */
+function initLightbox() {
+  const lb       = document.getElementById('lightbox');
+  const lbImg    = document.getElementById('lb-img');
+  const lbClose  = document.getElementById('lb-close');
+  const lbPrev   = document.getElementById('lb-prev');
+  const lbNext   = document.getElementById('lb-next');
+  const lbCount  = document.getElementById('lb-counter');
+  if (!lb) return;
+
+  let gallery = [];   // array of { src, alt } for current project
+  let current = 0;
+
+  function open(imgs, idx) {
+    gallery = imgs;
+    current = idx;
+    render();
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function close() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function render() {
+    lbImg.style.opacity = '0';
+    lbImg.style.transform = 'scale(0.92)';
+    setTimeout(() => {
+      lbImg.src  = gallery[current].src;
+      lbImg.alt  = gallery[current].alt;
+      lbImg.style.opacity = '1';
+      lbImg.style.transform = 'scale(1)';
+    }, 120);
+    lbCount.textContent = gallery.length > 1 ? `${current + 1} / ${gallery.length}` : '';
+    lbPrev.disabled = gallery.length < 2;
+    lbNext.disabled = gallery.length < 2;
+  }
+
+  function prev() { current = (current - 1 + gallery.length) % gallery.length; render(); }
+  function next() { current = (current + 1) % gallery.length; render(); }
+
+  lbClose.addEventListener('click', close);
+  lbPrev.addEventListener('click', prev);
+  lbNext.addEventListener('click', next);
+
+  // Close on backdrop click
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+
+  // Keyboard navigation
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape')      close();
+    if (e.key === 'ArrowLeft')   prev();
+    if (e.key === 'ArrowRight')  next();
+  });
+
+  // Touch / swipe support
+  let touchStartX = 0;
+  lb.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 50) { dx < 0 ? next() : prev(); }
+  });
+
+  // Wire up all project cards
+  document.querySelectorAll('.project-card').forEach(card => {
+    // Collect all clickable images in this card
+    const allImgs = [
+      ...card.querySelectorAll('.proj-slide[data-full]'),
+      ...card.querySelectorAll('.proj-single-img[data-full]'),
+    ];
+    if (!allImgs.length) return;
+
+    const imgData = allImgs.map(el => ({
+      src: el.getAttribute('data-full') || el.src,
+      alt: el.alt || '',
+    }));
+
+    allImgs.forEach((el, i) => {
+      el.addEventListener('click', e => {
+        e.stopPropagation();
+        open(imgData, i);
+      });
+    });
+  });
+}
+
+// Add initLightbox to DOMContentLoaded
+document.addEventListener('DOMContentLoaded', () => {
+  // Already initialised in the main listener above — append here calls it again
+  // so we just call directly if DOM is already ready
+  if (document.readyState === 'complete' || document.readyState === 'interactive') {
+    initLightbox();
+  }
+});

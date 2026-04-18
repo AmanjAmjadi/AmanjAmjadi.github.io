@@ -1172,3 +1172,107 @@ a.contact-value:hover { color: var(--accent); }
   .certs-grid,
   .contact-grid { gap: 14px; }
 }
+
+/* ══════════════════════════════════════
+   LIGHTBOX
+   ══════════════════════════════════════ */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.lightbox.open {
+  opacity: 1;
+  pointer-events: all;
+}
+.lb-img-wrap {
+  max-width: 90vw;
+  max-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lb-img {
+  max-width: 90vw;
+  max-height: 88vh;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+  transform: scale(0.92);
+  transition: transform 0.35s cubic-bezier(0.16,1,0.3,1), opacity 0.35s ease;
+  opacity: 0;
+}
+.lightbox.open .lb-img {
+  transform: scale(1);
+  opacity: 1;
+}
+.lb-close {
+  position: fixed;
+  top: 20px; right: 24px;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.2s;
+  z-index: 10000;
+}
+.lb-close:hover { background: rgba(255,255,255,0.2); transform: scale(1.1); }
+.lb-nav {
+  position: fixed;
+  top: 50%; transform: translateY(-50%);
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.2s;
+  z-index: 10000;
+}
+.lb-prev { left: 20px; }
+.lb-next { right: 20px; }
+.lb-nav:hover { background: rgba(255,255,255,0.25); }
+.lb-nav:disabled { opacity: 0.3; cursor: default; }
+.lb-counter {
+  position: fixed;
+  bottom: 20px; left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.6);
+  font-family: var(--font-mono);
+  background: rgba(0,0,0,0.4);
+  padding: 4px 14px;
+  border-radius: 100px;
+}
+
+/* Make carousel images & single images look clickable */
+.proj-slide, .proj-single-img {
+  cursor: zoom-in;
+}
+
+/* Contact secondary value */
+.contact-value-secondary {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
