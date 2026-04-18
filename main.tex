@@ -1,0 +1,84 @@
+\documentclass[a4paper,10pt]{article}
+
+% --- Packages ---
+\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{fontawesome5} 
+
+% --- Formatting ---
+\pagestyle{empty} 
+\raggedright 
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{12pt}{8pt}
+
+% Custom commands
+\newcommand{\entry}[4]{
+  \textbf{#1} \hfill \textbf{#2} \\
+  \textit{#3} \hfill \textit{#4} \\
+}
+
+\begin{document}
+
+% --- Header ---
+\begin{center}
+    {\Huge \textbf{Amanj Amjadi}} \\ [0.5em]
+    {\Large \textbf{Senior Flutter Developer}} \\ [0.5em]
+    Located in Sulaymaniyah, Kurdistan (Open to Relocation/Sponsorship) \\ [0.3em]
+    \href{mailto:amanjamjadi7@gmail.com}{amanjamjadi7@gmail.com} \ | \ +98 938 116 5550 \ | \ \href{https://github.com/AmanjAmjadi}{GitHub}
+\end{center}
+
+% --- Summary ---
+\section{Professional Summary}
+Senior Flutter Developer with 6+ years of experience engineering high-performance mobile applications, ranging from enterprise RFID systems to complex UI rendering and VPN tunneling. Highly proficient in AI-assisted development, leveraging prompt and context engineering to accelerate delivery, optimize architecture, and maintain high code quality. Complemented by a strong background in application security, ensuring all mobile applications are highly robust and resilient against OWASP vulnerabilities. Currently seeking a full-time role with visa sponsorship.
+
+% --- Skills ---
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \item \textbf{Mobile Development:} Flutter, Dart, Clean Architecture, MVVM, State Management (Bloc/Provider), Custom Native Channels, RFID Integration.
+    \item \textbf{AI \& Tooling:} Cursor, Prompt Engineering, Context Engineering, Apple App Store, Google Play Console, Git, CI/CD, Figma.
+    \item \textbf{Security \& Infrastructure:} Web App Penetration Testing, OWASP Top 10, CEH, V2Ray Core, VPN Tunneling Protocols, Linux (LPIC-1).
+\end{itemize}
+
+% --- Experience ---
+\section{Professional Experience}
+
+% --- Newest Role ---
+\entry{Senior Flutter Developer}{Jan 2026 -- Present}{Senitron Corp (USA)}{Remote}
+\begin{itemize}[leftmargin=0.2in]
+    \item \textbf{RFID Integration:} Leading development of a specialized RFID reader application to streamline enterprise inventory management and hardware-to-mobile communication.
+    \item \textbf{Lifecycle Management:} Overseeing the application's lifecycle from active development to maintenance, handling bug fixes and feature support for enterprise-grade hardware.
+    \item \textbf{Performance Optimization:} Engineered efficient data-handling logic to manage high-frequency RFID scans without compromising frontend UI performance.
+\end{itemize}
+
+% --- Previous Roles ---
+\entry{Senior Flutter Developer (Project Lead)}{2024 -- 2026}{Plantic, Poostin, Alef}{Remote}
+\begin{itemize}[leftmargin=0.2in]
+    \item \textbf{Plantic (Plant Care):} Directed end-to-end development and deployment to Google Play. Implemented complex UI/UX and customized scheduling notification systems.
+    \item \textbf{Poostin (AI Skin Care):} Architected a mobile solution utilizing AI models to analyze skin conditions, ensuring high-speed processing and low-latency feedback.
+    \item \textbf{Alef (Story Editor):} Developed a high-fidelity text editor for social media, managing custom font rendering, layer manipulation, and complex image processing.
+\end{itemize}
+
+\entry{Flutter Developer}{2022 -- 2024}{V2rayV \& Vpnv}{Remote}
+\begin{itemize}[leftmargin=0.2in]
+    \item \textbf{VPN Architecture:} Engineered \textit{V2rayV} and \textit{Vpnv} (published on Google Play). Implemented low-level V2Ray core protocols for secure, stable tunneling on Android.
+    \item \textbf{Secure Development:} Applied independent penetration testing insights to actively harden the mobile application codebases against common vulnerabilities.
+\end{itemize}
+
+\entry{Junior Flutter Developer}{2021 -- 2022}{Brookli}{Remote}
+\begin{itemize}[leftmargin=0.2in]
+    \item Developed responsive social media UI/UX and collaborated on state management and API integration workflows for a production-level codebase.
+\end{itemize}
+
+% --- Education & Certifications ---
+\section{Certifications \& Training}
+\begin{itemize}[leftmargin=0.2in, itemsep=2pt]
+    \item \textbf{Security:} CEH (Certified Ethical Hacker), PWK (Penetration Testing with Kali), Security+, OWASP Top 10.
+    \item \textbf{Infrastructure:} LPIC-1 (Linux Professional), Linux Essentials, Network+.
+\end{itemize}
+
+\end{document}

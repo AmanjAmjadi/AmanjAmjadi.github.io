@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amanj Amjadi — Senior Flutter Developer</title>
+  <meta name="description" content="Senior Flutter Developer with 6+ years of experience. Specializing in high-performance mobile apps, RFID systems, AI integration, and app security." />
+  <meta name="keywords" content="Flutter, Dart, Mobile Developer, Senior Flutter Developer, Amanj Amjadi" />
+  <meta property="og:title" content="Amanj Amjadi — Senior Flutter Developer" />
+  <meta property="og:description" content="Senior Flutter Developer with 6+ years of experience building high-performance mobile applications." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" id="nav-logo">
+        <span class="logo-bracket">&lt;</span>AA<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"        class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills"       class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience"   class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#projects"     class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certs</a></li>
+        <li><a href="#contact"      class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <a href="CV (1).pdf" download class="btn-cv" id="btn-download-cv">Download CV</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero" class="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-glow glow-3"></div>
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span> Open to Relocation &amp; Sponsorship
+      </div>
+      <h1 class="hero-name" id="hero-name">
+        <span class="name-line">Amanj</span>
+        <span class="name-line accent-text">Amjadi</span>
+      </h1>
+      <div class="hero-title" id="hero-title">
+        <span class="type-prefix">&gt; </span><span id="typed-text"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-sub" id="hero-sub">
+        6+ years crafting high-performance mobile experiences.<br />
+        Flutter · Dart · Clean Architecture · AI-Assisted Development
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#projects" class="btn-primary" id="btn-view-work">View My Work</a>
+        <a href="#contact"  class="btn-ghost"   id="btn-get-in-touch">Get in Touch</a>
+      </div>
+      <div class="hero-socials" id="hero-socials">
+        <a href="https://github.com/AmanjAmjadi" target="_blank" rel="noopener" class="social-link" id="social-github" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="mailto:amanjamjadi7@gmail.com" class="social-link" id="social-email" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+        <a href="tel:+989381165550" class="social-link" id="social-phone" aria-label="Phone">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <div class="avatar-initials">AA</div>
+            </div>
+          </div>
+          <div class="avatar-status">
+            <span class="status-dot"></span> Available for hire
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num">6<span class="stat-plus">+</span></span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">10<span class="stat-plus">+</span></span>
+              <span class="stat-label">Apps Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">5<span class="stat-plus">+</span></span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="about-lead">
+            Senior Flutter Developer with <strong>6+ years</strong> of experience engineering
+            high-performance mobile applications — from enterprise RFID systems to
+            AI-powered skincare analysis and secure VPN tunneling.
+          </p>
+          <p class="about-body">
+            I'm highly proficient in AI-assisted development, leveraging prompt and context
+            engineering to <strong>accelerate delivery</strong>, optimize architecture, and maintain
+            high code quality. My strong background in application security ensures every app
+            I build is resilient against OWASP vulnerabilities.
+          </p>
+          <p class="about-body">
+            📍 Based in <strong>Sulaymaniyah, Kurdistan</strong> — open to relocation and visa sponsorship worldwide.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            <span class="tag">Clean Architecture</span>
+            <span class="tag">BLoC</span>
+            <span class="tag">RFID Systems</span>
+            <span class="tag">App Security</span>
+            <span class="tag">AI-Assisted Dev</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">Technical Expertise</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category" id="skill-mobile">
+          <div class="skill-cat-header">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><circle cx="12" cy="18" r="1" fill="currentColor"/></svg>
+            </div>
+            <h3>Mobile Development</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">Flutter / Dart</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="96"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Clean Architecture</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">BLoC / Provider</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="94"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">RFID Integration</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Custom Native Channels</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-ai">
+          <div class="skill-cat-header">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <h3>AI &amp; Tooling</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">AI-Assisted Dev (Cursor)</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Prompt &amp; Context Engineering</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">CI/CD &amp; Git</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Google Play / App Store</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Figma</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-security">
+          <div class="skill-cat-header">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Security &amp; Infrastructure</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">Web App Pen Testing</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">OWASP Top 10</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">VPN / V2Ray Protocols</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Linux (LPIC-1)</span>
+              <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Experience</span>
+        <h2 class="section-title">Where I've Worked</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item active" id="exp-senitron">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-company">Senitron Corp</span>
+              <span class="timeline-location">🇺🇸 USA · Remote</span>
+            </div>
+            <div class="timeline-role">Senior Flutter Developer</div>
+            <div class="timeline-period">Jan 2026 — Present</div>
+            <ul class="timeline-points">
+              <li><strong>RFID Integration:</strong> Leading development of a specialized RFID reader application to streamline enterprise inventory management and hardware-to-mobile communication.</li>
+              <li><strong>Lifecycle Management:</strong> Overseeing the application's lifecycle from active development to maintenance, handling bug fixes and feature support for enterprise-grade hardware.</li>
+              <li><strong>Performance Optimization:</strong> Engineered efficient data-handling logic to manage high-frequency RFID scans without compromising frontend UI performance.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">Flutter</span>
+              <span class="tag tag-sm">RFID</span>
+              <span class="tag tag-sm">BLoC</span>
+              <span class="tag tag-sm">Enterprise</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-plantic">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-company">Plantic · Poostin · Alef</span>
+              <span class="timeline-location">Remote</span>
+            </div>
+            <div class="timeline-role">Senior Flutter Developer · Project Lead</div>
+            <div class="timeline-period">2024 — 2026</div>
+            <ul class="timeline-points">
+              <li><strong>Plantic (Plant Care):</strong> Directed end-to-end development and deployment to Google Play. Implemented complex UI/UX and customized scheduling notification systems.</li>
+              <li><strong>Poostin (AI Skin Care):</strong> Architected a mobile solution utilizing AI models to analyze skin conditions, ensuring high-speed processing and low-latency feedback.</li>
+              <li><strong>Alef (Story Editor):</strong> Developed a high-fidelity text editor for social media, managing custom font rendering, layer manipulation, and complex image processing.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">Flutter</span>
+              <span class="tag tag-sm">AI Integration</span>
+              <span class="tag tag-sm">Google Play</span>
+              <span class="tag tag-sm">Project Lead</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-vpn">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-company">V2rayV &amp; Vpnv</span>
+              <span class="timeline-location">Remote</span>
+            </div>
+            <div class="timeline-role">Flutter Developer</div>
+            <div class="timeline-period">2022 — 2024</div>
+            <ul class="timeline-points">
+              <li><strong>VPN Architecture:</strong> Engineered <em>V2rayV</em> and <em>Vpnv</em> (published on Google Play). Implemented low-level V2Ray core protocols for secure, stable tunneling on Android.</li>
+              <li><strong>Secure Development:</strong> Applied independent penetration testing insights to actively harden mobile application codebases against common vulnerabilities.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">Flutter</span>
+              <span class="tag tag-sm">V2Ray</span>
+              <span class="tag tag-sm">VPN</span>
+              <span class="tag tag-sm">Security</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-brookli">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-company">Brookli</span>
+              <span class="timeline-location">Remote</span>
+            </div>
+            <div class="timeline-role">Junior Flutter Developer</div>
+            <div class="timeline-period">2021 — 2022</div>
+            <ul class="timeline-points">
+              <li>Developed responsive social media UI/UX and collaborated on state management and API integration workflows for a production-level codebase.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">Flutter</span>
+              <span class="tag tag-sm">UI/UX</span>
+              <span class="tag tag-sm">API Integration</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Projects</span>
+        <h2 class="section-title">Featured Work</h2>
+        <p class="section-sub">A selection of apps I've built and shipped.</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card" id="proj-senitron">
+          <div class="project-image">
+            <div class="project-img-placeholder pi-blue">
+              <svg viewBox="0 0 60 60" fill="none"><rect x="10" y="5" width="40" height="50" rx="4" stroke="currentColor" stroke-width="2"/><path d="M20 20h20M20 30h20M20 40h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="46" cy="46" r="10" fill="#3b82f6" opacity=".9"/><path d="M43 46l2 2 4-4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="project-overlay">
+              <span class="project-status live">Live · Enterprise</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Senitron RFID Scanner</h3>
+            <p class="project-desc">Enterprise-grade RFID inventory management application. Handles high-frequency tag scanning with real-time hardware-to-mobile communication for warehouse operations.</p>
+            <div class="project-tech">
+              <span>Flutter</span><span>RFID</span><span>BLoC</span><span>Hardware SDK</span>
+            </div>
+            <div class="project-links">
+              <span class="project-link-disabled">🔒 Private / Enterprise</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-poostin">
+          <div class="project-image">
+            <div class="project-img-placeholder pi-purple">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="22" r="12" stroke="currentColor" stroke-width="2"/><path d="M16 50c0-7.732 6.268-14 14-14s14 6.268 14 14" stroke="currentColor" stroke-width="2"/><circle cx="44" cy="16" r="8" fill="#a855f7" opacity=".9"/><path d="M41 16l2 2 4-4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="project-overlay">
+              <span class="project-status ai">AI Powered</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Poostin — AI Skin Care</h3>
+            <p class="project-desc">AI-powered skincare analysis app that identifies skin conditions from photos. Features low-latency AI model inference and personalized product recommendations.</p>
+            <div class="project-tech">
+              <span>Flutter</span><span>AI/ML</span><span>Camera API</span><span>Provider</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" id="proj-poostin-store">View on Play Store →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-plantic">
+          <div class="project-image">
+            <div class="project-img-placeholder pi-green">
+              <svg viewBox="0 0 60 60" fill="none"><path d="M30 50V25" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M30 25c0 0-10-8-10-18 0 0 10 4 10 18z" fill="#22c55e" opacity=".5" stroke="currentColor" stroke-width="1.5"/><path d="M30 32c0 0 10-6 18-4 0 0-6 10-18 4z" fill="#22c55e" opacity=".5" stroke="currentColor" stroke-width="1.5"/><path d="M30 40c0 0-8-4-10-12 0 0 10 0 10 12z" fill="#22c55e" opacity=".5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div class="project-overlay">
+              <span class="project-status live">Google Play</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Plantic — Smart Plant Care</h3>
+            <p class="project-desc">End-to-end plant care companion app with intelligent watering schedules, custom notification systems, and a rich library of plant care guides.</p>
+            <div class="project-tech">
+              <span>Flutter</span><span>Push Notifications</span><span>Scheduling</span><span>BLoC</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" id="proj-plantic-store">View on Play Store →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-v2rayv">
+          <div class="project-image">
+            <div class="project-img-placeholder pi-cyan">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="18" stroke="currentColor" stroke-width="2"/><path d="M30 12v36M12 30h36" stroke="currentColor" stroke-width="1.5" opacity=".4"/><path d="M19 19c6 3 10 11 11 22M41 19c-6 3-10 11-11 22" stroke="currentColor" stroke-width="1.5"/><circle cx="46" cy="14" r="8" fill="#06b6d4" opacity=".9"/><path d="M43 14l2 2 4-4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="project-overlay">
+              <span class="project-status live">Google Play</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">V2rayV — Secure VPN</h3>
+            <p class="project-desc">Production VPN application built on V2Ray core protocols. Delivers secure, stable tunneling on Android with a clean, intuitive UI and advanced configuration options.</p>
+            <div class="project-tech">
+              <span>Flutter</span><span>V2Ray Core</span><span>VPN Service</span><span>Security</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" id="proj-vpn-store">View on Play Store →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" id="proj-alef">
+          <div class="project-image">
+            <div class="project-img-placeholder pi-orange">
+              <svg viewBox="0 0 60 60" fill="none"><rect x="8" y="8" width="44" height="44" rx="8" stroke="currentColor" stroke-width="2"/><path d="M18 22h24M18 30h16M18 38h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="34" y="28" width="14" height="14" rx="3" fill="#f97316" opacity=".8"/><path d="M38 35h6M38 32v6" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div class="project-overlay">
+              <span class="project-status">Social</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Alef — Story Editor</h3>
+            <p class="project-desc">High-fidelity social media story editor with custom font rendering, multi-layer image manipulation, text effects, and real-time preview for creative content creation.</p>
+            <div class="project-tech">
+              <span>Flutter</span><span>Canvas API</span><span>Image Processing</span><span>Layers</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" id="proj-alef-link">View Project →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add More CTA -->
+        <div class="project-card project-add" id="proj-more">
+          <div class="project-add-inner">
+            <div class="add-icon">+</div>
+            <p>More projects coming soon…</p>
+            <span>Contact me to see private / NDA work</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATIONS ── -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / Certifications</span>
+        <h2 class="section-title">Credentials</h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card" id="cert-ceh">
+          <div class="cert-icon cert-red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="cert-info">
+            <h4>CEH</h4>
+            <p>Certified Ethical Hacker</p>
+            <span class="cert-badge">Security</span>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-pwk">
+          <div class="cert-icon cert-red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div class="cert-info">
+            <h4>PWK</h4>
+            <p>Pentesting with Kali Linux</p>
+            <span class="cert-badge">Security</span>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-secplus">
+          <div class="cert-icon cert-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+          </div>
+          <div class="cert-info">
+            <h4>Security+</h4>
+            <p>CompTIA Security+</p>
+            <span class="cert-badge">Security</span>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-owasp">
+          <div class="cert-icon cert-orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="cert-info">
+            <h4>OWASP Top 10</h4>
+            <p>Web Application Security</p>
+            <span class="cert-badge">Security</span>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-lpic">
+          <div class="cert-icon cert-green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 8l4 4-4 4M13 16h4"/></svg>
+          </div>
+          <div class="cert-info">
+            <h4>LPIC-1</h4>
+            <p>Linux Professional Certified</p>
+            <span class="cert-badge">Infrastructure</span>
+          </div>
+        </div>
+
+        <div class="cert-card" id="cert-netplus">
+          <div class="cert-icon cert-green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="M12 8v4M10 16l-3 1M14 16l3 1"/></svg>
+          </div>
+          <div class="cert-info">
+            <h4>Network+</h4>
+            <p>CompTIA Network+</p>
+            <span class="cert-badge">Infrastructure</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 / Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-sub">I'm actively looking for new opportunities. Whether it's a question or a project, my inbox is always open.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item" id="contact-email">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:amanjamjadi7@gmail.com" class="contact-value">amanjamjadi7@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-phone">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Phone / WhatsApp</span>
+              <a href="tel:+989381165550" class="contact-value">+98 938 116 5550</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-github">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/AmanjAmjadi" target="_blank" rel="noopener" class="contact-value">github.com/AmanjAmjadi</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-location">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Sulaymaniyah, Kurdistan · Open to Relocation</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-cta">
+          <div class="cta-card">
+            <h3>Ready to collaborate?</h3>
+            <p>I'm currently open to full-time positions and interesting freelance projects. Let's build something great together.</p>
+            <a href="mailto:amanjamjadi7@gmail.com" class="btn-primary" id="btn-email-me">Send me an email</a>
+            <a href="CV (1).pdf" download class="btn-ghost" id="btn-download-cv2">Download my CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>AA<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-copy">© 2026 Amanj Amjadi. Designed &amp; built with ❤️</p>
+        <div class="footer-links">
+          <a href="https://github.com/AmanjAmjadi" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:amanjamjadi7@gmail.com">Email</a>
+          <a href="CV (1).pdf" download>Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
