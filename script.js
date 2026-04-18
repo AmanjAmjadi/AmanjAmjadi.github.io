@@ -345,6 +345,7 @@ function initCarousels() {
     { id: 'plantic-carousel',  dotsId: 'plantic-dots'  },
     { id: 'v2rayv-carousel',   dotsId: 'v2rayv-dots'   },
     { id: 'brookli-carousel',  dotsId: 'brookli-dots'  },
+    { id: 'alef-carousel',     dotsId: 'alef-dots'     },
   ];
 
   carousels.forEach(({ id, dotsId }) => {
