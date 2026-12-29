@@ -39,7 +39,7 @@ my_portfolio/
 ├── index.html       ← Main portfolio page
 ├── style.css        ← All styles (dark theme, animations)
 ├── script.js        ← Interactions (particles, typewriter, etc.)
-├── CV (1).pdf       ← Downloadable CV
+├── Amanj_Amjadi_CV.pdf       ← Downloadable CV
 └── README.md        ← This file
 ```
 
